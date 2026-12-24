@@ -77,11 +77,6 @@ h2 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); }
 .papers li:last-child { border: 0; }
 
 /* ---------- Publications ---------- */
-.filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 28px var(--gutter) 8px; }
-.filter button { font: inherit; font-size: .9375rem; min-height: 44px; padding: 0 16px; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 22px; cursor: pointer; }
-.filter button:hover { border-color: var(--ink); }
-.filter button[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
-#count { margin-left: 8px; color: var(--muted); font-size: .9375rem; }
 .year { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 0 32px; padding: 0 var(--gutter); max-width: 1360px; }
 .year > h2 { position: sticky; top: 84px; align-self: start; padding-top: 30px; font-size: 1.6rem; }
 .pub { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 28px; padding: 32px 0; border-bottom: 1px solid var(--line); }

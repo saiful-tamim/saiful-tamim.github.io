@@ -30,20 +30,4 @@
     };
     addEventListener('scroll', mark, { passive: true }); mark();
   }
-
-  // Publications: filter by topic
-  const buttons = [...document.querySelectorAll('.filter button')];
-  buttons.forEach(b => b.addEventListener('click', () => {
-    buttons.forEach(o => o.setAttribute('aria-pressed', o === b));
-    let n = 0;
-    document.querySelectorAll('.year').forEach(y => {
-      let any = false;
-      y.querySelectorAll('.pub').forEach(p => {
-        const on = b.value === 'all' || p.dataset.topic === b.value;
-        p.hidden = !on; if (on) { any = true; n++; }
-      });
-      y.hidden = !any;
-    });
-    document.getElementById('count').textContent = n + (n === 1 ? ' paper' : ' papers');
-  }));
 })();
