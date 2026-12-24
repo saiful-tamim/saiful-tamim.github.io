@@ -59,18 +59,19 @@ h2 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); }
 .index a { display: block; padding: 9px 0; color: var(--muted); text-decoration: none; }
 .index a:hover { color: var(--ink); text-decoration: underline; }
 .index a[aria-current] { color: var(--ink); font-weight: 620; }
-.area { padding-bottom: clamp(64px, 9vw, 120px); }
-.area figure { background: #f3f7f9; }
-.area figure > img, .area figure > video, .area figure > a, .area iframe { width: 100%; max-height: 540px; }
-.area figure > img { object-fit: contain; }
+.area { --fig: 33.333%;   /* figure width as a share of the column */
+  display: grid; grid-template-columns: var(--fig) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: clamp(24px, 3vw, 44px); align-items: start; padding-bottom: clamp(56px, 7vw, 96px); }
+.area > * { grid-column: 2; }
+.area > figure { grid-column: 1; grid-row: 1 / span 4; }
+.area figure > img, .area figure > video, .area figure > a, .area iframe { width: 100%; }
 .area iframe { display: block; aspect-ratio: 16 / 9; border: 0; }
 .area figcaption { background: var(--wall); padding-top: 10px; color: var(--muted); font-size: .9375rem; }
-.small-fig { max-width: 420px; }
+.small-fig { max-width: 240px; }
 .watch { position: relative; display: block; }
-.watch img { width: 100%; aspect-ratio: 16 / 9; max-height: 540px; object-fit: cover; }
-.watch span { position: absolute; left: 0; bottom: 0; background: var(--ink); color: #fff; padding: 12px 18px; }
+.watch img { width: 100%; }
+.watch span { position: absolute; left: 0; bottom: 0; background: var(--ink); color: #fff; padding: 6px 12px; font-size: .875rem; }
 .watch:hover span { background: var(--link); }
-.area h2 { margin: 28px 0 16px; }
+.area h2 { margin: 0 0 14px; font-size: clamp(1.4rem, 2vw, 1.9rem); }
 .area > p { max-width: 42em; }
 .area h3 { margin: 28px 0 4px; font-size: 1.0625rem; font-weight: 620; }
 .papers li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .9688rem; line-height: 1.5; }
@@ -110,6 +111,9 @@ footer a { color: var(--on-light); }
   .course { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
+  .area { display: block; }
+  .area h2 { margin-top: 22px; }
+  .area > figure { max-width: 260px; }
   .wall { flex-wrap: wrap; padding-top: 6px; }
   .wall a { padding: 6px 0; }
   .wall nav { width: 100%; justify-content: space-between; font-size: .9375rem; }
