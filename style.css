@@ -2,14 +2,14 @@
 @font-face { font-family: Archivo; src: url(assets/archivo.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 @font-face { font-family: Archivo; src: url(assets/archivo-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; }
 
-/* Colours are taken from the bubble photographs and the hydraulic-jump figure */
+/* The gradient follows the colours of the stratified-fluid figure */
 :root {
   --wall: #ffffff;
   --ink: #0d2233;
   --muted: #4a5b69;
   --line: #c5d3db;
   --link: #2326c8;
-  --light: linear-gradient(112deg, #5ca1c2 0%, #9ebfd4 48%, #e8baba 100%);
+  --light: linear-gradient(112deg, #f8cf4d 0%, #f2935f 52%, #cf6a9d 100%);   /* gradient on title bands and footer */
   --on-light: var(--ink);   /* text colour on the gradient */
   --gutter: clamp(20px, 4vw, 56px);
 }
