@@ -2,43 +2,43 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saiful Tamim</title>
+<meta name="description" content="Saiful Islam Tamim, researcher in interfacial fluid dynamics, transport phenomena, and soft and active matter at UNC-Chapel Hill.">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="hero">
-    <img src="bubble_banner.png" alt="">
-    <nav>
-      <a href="index.html" class="active">Home</a>
+  <header class="wall">
+    <a class="name" href="index.html">Saiful Tamim</a>
+    <nav aria-label="Main">
       <a href="research.html">Research</a>
-      <a href="teaching.html">Teaching</a>
       <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
     </nav>
-  </div>
+  </header>
 
-  <div class="wrap">
-
-    <div class="grid-2">
-
-      <div class="side-col">
-        <img class="headshot" src="headshot.JPG" alt="Saiful Tamim">
-        <p class="side-contact">
-          <span class="side-email"><a href="mailto:stamim@unc.edu">stamim@unc.edu</a></span>
-          <span class="side-cv"><a href="CV_Tamim.pdf" target="_blank" rel="noopener">C.V.</a></span>
-        </p>
+  <main>
+    <section class="hero">
+      <canvas id="bubble" role="img" aria-label="Animation of a bubble attached beneath a wall, oscillating and moving to the right"></canvas>
+      <div class="hero-text">
+        <div>
+          <h1>Saiful Islam Tamim</h1>
+          <p>Postdoctoral Research Associate, University of North Carolina at Chapel Hill</p>
+        </div>
+        <div class="drive">
+          <label for="drive">Vibration amplitude</label>
+          <input id="drive" type="range" min="0" max="1" step="0.01" value="0.8">
+          <p id="drive-state" aria-live="polite"></p>
+          <button id="bubble-toggle" type="button">Pause</button><small>Schematic of a <a href="research.html#propulsion" style="color:inherit">galloping bubble</a></small>
+        </div>
       </div>
+    </section>
 
-      <section class="intro">
-        <h2 class="bigname">Saiful Islam Tamim</h2>
-
-        <ul class="bio-list">
-          <li>Postdoctoral Research Associate, University of North Carolina at Chapel Hill</li>
-          <li>Ph.D., Mechanical Engineering, Clemson University</li>
-          <li>B.Sc., Mechanical Engineering, Bangladesh University of Engineering and Technology</li>
-        </ul>
-
+    <section class="about">
+      <img src="assets/portrait.jpg" width="900" height="1080" alt="Portrait of Saiful Tamim">
+      <div>
         <p class="lead">
           I am a researcher and educator with a deep curiosity about the physical science of
           interfacial fluid dynamics, transport phenomena, and soft and active matter.
@@ -46,26 +46,41 @@
           understanding of complex systems across wide-ranging engineering and
           environmental processes.
         </p>
-      </section>
-
-    </div>
-
-    <section class="figure-band">
-      <h2 class="visuals-title">Research Visuals</h2>
-      <img src="fig1.png" alt="Montage of research figures: bubbles, waves, drops, and interfacial patterns">
+        <ul class="degrees">
+          <li>Ph.D., Mechanical Engineering, Clemson University</li>
+          <li>B.Sc., Mechanical Engineering, Bangladesh University of Engineering and Technology</li>
+        </ul>
+        <div class="links">
+          <a href="CV_Tamim.pdf" target="_blank" rel="noopener">Curriculum vitae (PDF)</a>
+          <a href="mailto:stamim@unc.edu">stamim@unc.edu</a>
+        </div>
+      </div>
     </section>
 
+    <section>
+      <div class="strip-head"><h2>Research</h2><a href="research.html">All research areas</a></div>
+      <div class="strip">
+        <a href="research.html#propulsion"><img src="assets/bubble.jpg" alt=""><span>Spontaneous propulsion at vibrating interfaces</span></a>
+        <a href="research.html#granular"><img src="assets/walker.jpg" alt=""><span>Wave-guided granular matter</span></a>
+        <a href="research.html#stratified"><img src="assets/stratified.jpg" alt=""><span>Diffusion-induced transport in stratified fluid</span></a>
+        <a href="research.html#soft"><img src="assets/drop.jpg" alt=""><span>Capillary driven transport on soft materials</span></a>
+        <a href="research.html#patterns"><img src="corner.png" alt=""><span>Free surface pattern formation</span></a>
+      </div>
+      <div class="shapes"><img src="assets/shapes.png" width="1630" height="360" loading="lazy" alt="Bubble and drop shapes from theory and experiment, a drop on a soft substrate, the Plateau–Rayleigh instability, drop oscillation modes, and polygonal hydraulic jump outlines"></div>
+    </section>
+  </main>
 
-
-    <div class="social-bar">
-      <a href="https://x.com/saifulitamim" target="_blank" rel="noopener">Twitter</a>
-      <a href="https://bsky.app/profile/saifult.bsky.social" target="_blank" rel="noopener">Bluesky</a>
-      <a href="https://scholar.google.com/citations?user=1QAq8esAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="https://www.linkedin.com/in/saiful-tamim/" target="_blank" rel="noopener">LinkedIn</a>
+  <footer>
+    <a href="mailto:stamim@unc.edu">stamim@unc.edu</a>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=1QAq8esAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
       <a href="https://www.researchgate.net/profile/Saiful-Tamim" target="_blank" rel="noopener">ResearchGate</a>
+      <a href="https://www.linkedin.com/in/saiful-tamim/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://bsky.app/profile/saifult.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://x.com/saifulitamim" target="_blank" rel="noopener">Twitter</a>
     </div>
+  </footer>
 
-  </div>
-
+  <script src="assets/bubble.js" defer></script>
 </body>
 </html>
